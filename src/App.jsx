@@ -3,7 +3,7 @@ import './App.css'
 import SearchIcon from "./search.svg"
 import MovieCard from "./MovieCard";
 
-const API_URL = "http://www.omdbapi.com/?i=tt3896198&apikey=ffa78b76";
+const API_URL = "https://www.omdbapi.com/?i=tt3896198&apikey=ffa78b76";
 
 function App() {
   const [movies, setMovies] = useState([])
